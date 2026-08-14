@@ -19,27 +19,27 @@ export const AnnouncementBar: React.FC = () => {
 
   return (
     <div
-      className="bg-slate-900 text-amber-300 text-xs sm:text-sm py-2 px-4 flex items-center justify-between border-b border-amber-500/20 shadow-inner relative z-50 transition-all"
+      className="bg-[#0F2C59] text-[#F59E0B] text-xs sm:text-sm py-2 px-4 flex items-center justify-between border-b border-[#D90429]/30 shadow-inner relative z-50 transition-all"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
       <button
         onClick={() => setIndex((prev) => (prev - 1 + ANNOUNCEMENTS.length) % ANNOUNCEMENTS.length)}
-        className="text-slate-400 hover:text-amber-300 p-1 transition-colors"
+        className="text-slate-300 hover:text-white p-1 transition-colors"
         aria-label="Anuncio anterior"
       >
         <ChevronLeft className="w-4 h-4" />
       </button>
 
-      <div className="flex items-center gap-2 font-medium text-center truncate px-2 text-slate-100">
-        <Sparkles className="w-4 h-4 text-amber-400 shrink-0 animate-pulse" />
+      <div className="flex items-center gap-2 font-bold text-center truncate px-2 text-white">
+        <Sparkles className="w-4 h-4 text-[#F59E0B] shrink-0 animate-pulse" />
         <span className="truncate">{ANNOUNCEMENTS[index]}</span>
       </div>
 
       <div className="flex items-center gap-2">
         <button
           onClick={() => setIndex((prev) => (prev + 1) % ANNOUNCEMENTS.length)}
-          className="text-slate-400 hover:text-amber-300 p-1 transition-colors"
+          className="text-slate-300 hover:text-white p-1 transition-colors"
           aria-label="Siguiente anuncio"
         >
           <ChevronRight className="w-4 h-4" />
@@ -47,7 +47,7 @@ export const AnnouncementBar: React.FC = () => {
 
         <button
           onClick={() => setIsVisible(false)}
-          className="text-slate-400 hover:text-slate-200 p-1 ml-2 border-l border-slate-700"
+          className="text-slate-300 hover:text-white p-1 ml-2 border-l border-[#D90429]/40"
           aria-label="Cerrar barra"
         >
           <X className="w-3.5 h-3.5" />

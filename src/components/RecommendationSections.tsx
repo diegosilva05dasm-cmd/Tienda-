@@ -94,7 +94,7 @@ export const RecommendationSections: React.FC = () => {
               </div>
               <div>
                 <h2 className="text-xl font-extrabold text-slate-900">Los Más Vendidos</h2>
-                <p className="text-xs text-slate-500">Los favoritos elegidos por los clientes de DyM</p>
+                <p className="text-xs text-slate-500">Los favoritos elegidos por los clientes de SanduCompra</p>
               </div>
             </div>
           </div>

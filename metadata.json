@@ -1,6 +1,6 @@
 {
-  "name": "DyM Multitienda - E-Commerce & Favoritos",
-  "description": "E-commerce completo DyM Multitienda con sistema avanzado de Favoritos (Wishlist), carrito sincronizado, cotizaciones WhatsApp, multimoneda UYU/USD/BRL, cupones, cálculo de envíos, ofertas del día y recomendaciones.",
+  "name": "SanduCompra Multitienda - E-Commerce & Favoritos",
+  "description": "E-commerce completo SanduCompra Multitienda con sistema avanzado de Favoritos (Wishlist), carrito sincronizado, cotizaciones WhatsApp, multimoneda UYU/USD/BRL, cupones, cálculo de envíos, ofertas del día y recomendaciones.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

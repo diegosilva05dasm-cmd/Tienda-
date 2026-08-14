@@ -296,7 +296,7 @@ export const URUGUAY_DEPARTMENTS: DepartmentShipping[] = [
 
 export const VALID_COUPONS: Coupon[] = [
   {
-    code: 'DYM10',
+    code: 'SANDU10',
     type: 'percent',
     value: 10,
     minPurchaseUYU: 1000,
@@ -310,7 +310,7 @@ export const VALID_COUPONS: Coupon[] = [
     description: 'Envío Gratis a todo Uruguay en compras mayores a $1.500 UYU'
   },
   {
-    code: 'DYM2026',
+    code: 'SANDU2026',
     type: 'fixed',
     value: 500,
     minPurchaseUYU: 3000,
@@ -328,5 +328,5 @@ export const ANNOUNCEMENTS = [
   "🚚 Envíos Gratis a todo Uruguay en compras desde $2.000 UYU",
   "💳 Hasta 12 cuotas sin recargo con todas las tarjetas de crédito",
   "⭐ Sistema exclusivo de Favoritos: guarda, organiza y sincroniza tus compras",
-  "📲 Atención directa y asesoramiento personalizado por WhatsApp al 099 123 456"
+  "📲 Atención directa y asesoramiento personalizado por WhatsApp al 098 393 406"
 ];

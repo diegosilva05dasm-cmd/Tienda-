@@ -67,8 +67,8 @@ export const WishlistPanel: React.FC<WishlistPanelProps> = ({ isDrawer = false }
   };
 
   const handleSingleWhatsAppBuy = (productName: string, priceUYU: number, qty: number) => {
-    let msg = `Hola DyM Multitienda, quisiera comprar *${qty} unidad(es)* de mi Lista de Favoritos:\n\n*${productName}*\nTotal: ${formatPrice(priceUYU * qty)}.`;
-    window.open(`https://wa.me/59899123456?text=${encodeURIComponent(msg)}`, '_blank');
+    let msg = `Hola SanduCompra Multitienda, quisiera comprar *${qty} unidad(es)* de mi Lista de Favoritos:\n\n*${productName}*\nTotal: ${formatPrice(priceUYU * qty)}.`;
+    window.open(`https://wa.me/59898393406?text=${encodeURIComponent(msg)}`, '_blank');
   };
 
   if (wishlistItemsWithProducts.length === 0) {

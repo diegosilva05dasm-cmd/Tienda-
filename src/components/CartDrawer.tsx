@@ -52,7 +52,7 @@ export const CartDrawer: React.FC = () => {
 
   const handleCheckoutWhatsApp = () => {
     const encodedMsg = generateWhatsAppMessage(deliveryAddress);
-    window.open(`https://wa.me/59899123456?text=${encodedMsg}`, '_blank');
+    window.open(`https://wa.me/59898393406?text=${encodedMsg}`, '_blank');
   };
 
   return (
@@ -255,7 +255,7 @@ export const CartDrawer: React.FC = () => {
                       <div className="flex gap-2">
                         <input
                           type="text"
-                          placeholder="Ej: DYM10 o ENVIOGRATIS"
+                          placeholder="Ej: SANDU10 o ENVIOGRATIS"
                           value={couponCode}
                           onChange={(e) => setCouponCode(e.target.value)}
                           className="flex-1 p-2 bg-slate-50 border border-slate-200 rounded-xl text-xs font-mono uppercase text-slate-900 outline-none focus:border-blue-500"

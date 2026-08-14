@@ -84,9 +84,9 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, compact = fal
   };
 
   const handleWhatsAppBuy = () => {
-    let msg = `Hola DyM Multitienda, quisiera comprar *${quantity} unidad(es)* de *${product.name}* (Precio: ${formatPrice(product.priceUYU * quantity)}).`;
+    let msg = `Hola SanduCompra Multitienda, quisiera comprar *${quantity} unidad(es)* de *${product.name}* (Precio: ${formatPrice(product.priceUYU * quantity)}).`;
     msg += `\n¿Tienen disponibilidad y envío inmediato?`;
-    window.open(`https://wa.me/59899123456?text=${encodeURIComponent(msg)}`, '_blank');
+    window.open(`https://wa.me/59898393406?text=${encodeURIComponent(msg)}`, '_blank');
   };
 
   const handleShare = (e: React.MouseEvent) => {

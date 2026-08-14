@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { useStore } from '../context/StoreContext';
+import { SanduComprasLogo } from './SanduComprasLogo';
 import { ViewTab } from '../types';
 import {
   Heart,
@@ -47,7 +48,7 @@ export const Header: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
         <div className="flex items-center justify-between gap-4">
           
-          {/* Brand Logo */}
+          {/* Brand Logo with Image */}
           <div className="flex items-center gap-3">
             <button
               onClick={() => {
@@ -55,19 +56,9 @@ export const Header: React.FC = () => {
                 setActiveCategory('Todas');
                 setSearchQuery('');
               }}
-              className="flex items-center gap-2.5 group text-left"
+              className="group text-left focus:outline-none"
             >
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-700 via-indigo-600 to-amber-500 flex items-center justify-center text-white font-black text-xl shadow-md group-hover:scale-105 transition-transform">
-                DyM
-              </div>
-              <div>
-                <span className="text-xl font-extrabold tracking-tight text-slate-900 group-hover:text-blue-600 transition-colors block leading-tight">
-                  DyM <span className="text-blue-600">Multitienda</span>
-                </span>
-                <span className="text-[10px] uppercase font-bold tracking-widest text-slate-500 block">
-                  Uruguay E-Commerce
-                </span>
-              </div>
+              <SanduComprasLogo variant="full" size="md" />
             </button>
           </div>
 
@@ -76,10 +67,10 @@ export const Header: React.FC = () => {
             <div className="relative w-full">
               <input
                 type="text"
-                placeholder="Buscar productos, marcas, categorías..."
+                placeholder="Buscar productos en SanduCompras..."
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                className="w-full pl-10 pr-10 py-2.5 bg-slate-100 hover:bg-slate-50 focus:bg-white text-slate-900 placeholder-slate-400 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-100 outline-none transition-all text-sm font-medium"
+                className="w-full pl-10 pr-10 py-2.5 bg-slate-100 hover:bg-slate-50 focus:bg-white text-slate-900 placeholder-slate-400 rounded-xl border border-slate-200 focus:border-[#0F2C59] focus:ring-2 focus:ring-[#0F2C59]/10 outline-none transition-all text-sm font-medium"
               />
               <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-3.5" />
               {searchQuery && (
@@ -104,7 +95,7 @@ export const Header: React.FC = () => {
               }}
               className={`relative flex items-center gap-2 px-3 py-2 rounded-xl border transition-all ${
                 activeTab === 'wishlist' || wishlistCount > 0
-                  ? 'bg-rose-50 text-rose-600 border-rose-200 hover:bg-rose-100'
+                  ? 'bg-rose-50 text-[#D90429] border-rose-200 hover:bg-rose-100'
                   : 'bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100'
               }`}
               title="Mis Favoritos"
@@ -112,7 +103,7 @@ export const Header: React.FC = () => {
               <div className="relative">
                 <Heart
                   className={`w-5 h-5 transition-transform ${
-                    wishlistCount > 0 ? 'fill-rose-500 text-rose-500 scale-110' : ''
+                    wishlistCount > 0 ? 'fill-[#D90429] text-[#D90429] scale-110' : ''
                   }`}
                 />
                 <AnimatePresence>
@@ -121,7 +112,7 @@ export const Header: React.FC = () => {
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
                       exit={{ scale: 0 }}
-                      className="absolute -top-2 -right-2.5 bg-rose-600 text-white text-[11px] font-black w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow-xs"
+                      className="absolute -top-2 -right-2.5 bg-[#D90429] text-white text-[11px] font-black w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow-xs"
                     >
                       {wishlistCount}
                     </motion.span>
@@ -134,7 +125,7 @@ export const Header: React.FC = () => {
             {/* Shopping Cart Header Button */}
             <button
               onClick={() => setIsCartOpen(true)}
-              className="relative flex items-center gap-2 px-3.5 py-2 bg-gradient-to-r from-blue-600 to-indigo-600 text-white hover:from-blue-700 hover:to-indigo-700 rounded-xl shadow-xs hover:shadow-md transition-all"
+              className="relative flex items-center gap-2 px-3.5 py-2 bg-gradient-to-r from-[#0F2C59] to-[#1E40AF] text-white hover:from-[#0B2144] hover:to-[#1D3557] rounded-xl shadow-xs hover:shadow-md transition-all border border-[#0F2C59]/30"
             >
               <div className="relative">
                 <ShoppingBag className="w-5 h-5" />
@@ -144,7 +135,7 @@ export const Header: React.FC = () => {
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
                       exit={{ scale: 0 }}
-                      className="absolute -top-2 -right-2 bg-amber-400 text-slate-950 text-[11px] font-black w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow-xs"
+                      className="absolute -top-2 -right-2 bg-[#D90429] text-white text-[11px] font-black w-5 h-5 rounded-full flex items-center justify-center border-2 border-white shadow-xs"
                     >
                       {cartTotalCount}
                     </motion.span>
@@ -152,7 +143,7 @@ export const Header: React.FC = () => {
                 </AnimatePresence>
               </div>
               <div className="hidden sm:block text-left">
-                <span className="text-[10px] uppercase font-bold text-blue-200 block leading-tight">
+                <span className="text-[10px] uppercase font-extrabold text-blue-200 block leading-tight">
                   Carrito
                 </span>
                 <span className="text-xs font-black block leading-tight">
@@ -176,7 +167,7 @@ export const Header: React.FC = () => {
           <div className="relative w-full">
             <input
               type="text"
-              placeholder="Buscar productos en DyM..."
+              placeholder="Buscar productos en SanduCompra..."
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               className="w-full pl-10 pr-10 py-2 bg-slate-100 text-slate-900 placeholder-slate-400 rounded-xl border border-slate-200 text-sm font-medium"

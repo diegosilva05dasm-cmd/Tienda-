@@ -86,8 +86,8 @@ export const ProductQuickViewModal: React.FC = () => {
   };
 
   const handleWhatsAppBuy = () => {
-    let msg = `Hola DyM Multitienda, quisiera adquirir *${quantity} unidad(es)* de *${product.name}* (Precio: ${formatPrice(product.priceUYU * quantity)}).`;
-    window.open(`https://wa.me/59899123456?text=${encodeURIComponent(msg)}`, '_blank');
+    let msg = `Hola SanduCompra Multitienda, quisiera adquirir *${quantity} unidad(es)* de *${product.name}* (Precio: ${formatPrice(product.priceUYU * quantity)}).`;
+    window.open(`https://wa.me/59898393406?text=${encodeURIComponent(msg)}`, '_blank');
   };
 
   const handleShare = () => {

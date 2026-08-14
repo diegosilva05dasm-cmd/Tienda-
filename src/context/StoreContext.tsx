@@ -104,11 +104,11 @@ interface StoreContextType {
 const StoreContext = createContext<StoreContextType | undefined>(undefined);
 
 const LOCAL_STORAGE_KEYS = {
-  WISHLIST: 'dym_multitienda_wishlist_v1',
-  CART: 'dym_multitienda_cart_v1',
-  RECENTLY_VIEWED: 'dym_multitienda_recent_v1',
-  CURRENCY: 'dym_multitienda_currency_v1',
-  DEPT: 'dym_multitienda_dept_v1',
+  WISHLIST: 'sanducompra_multitienda_wishlist_v1',
+  CART: 'sanducompra_multitienda_cart_v1',
+  RECENTLY_VIEWED: 'sanducompra_multitienda_recent_v1',
+  CURRENCY: 'sanducompra_multitienda_currency_v1',
+  DEPT: 'sanducompra_multitienda_dept_v1',
 };
 
 export const StoreProvider: React.FC<{ children: ReactNode }> = ({ children }) => {
@@ -547,9 +547,9 @@ export const StoreProvider: React.FC<{ children: ReactNode }> = ({ children }) =
 
   // WhatsApp Message Generator
   const generateWhatsAppMessage = (customAddress = ''): string => {
-    if (cart.length === 0) return 'Hola DyM Multitienda, quisiera realizar una consulta.';
+    if (cart.length === 0) return 'Hola SanduCompra Multitienda, quisiera realizar una consulta.';
 
-    let text = `*¡Hola DyM Multitienda! Quisiera realizar el siguiente pedido:*\n\n`;
+    let text = `*¡Hola SanduCompra Multitienda! Quisiera realizar el siguiente pedido:*\n\n`;
     text += `*🛍️ DETALLE DEL PEDIDO:*\n`;
 
     cart.forEach((item, index) => {
